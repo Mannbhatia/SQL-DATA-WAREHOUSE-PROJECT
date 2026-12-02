@@ -225,6 +225,7 @@ declare @start_time datetime, @end_time datetime, @batch_start_time datetime, @b
 		print 'error line : ' + cast(error_line() as varchar);
 		print 'error number : ' + cast(error_number() as varchar);
 		print 'error state : ' + cast(error_state() as varchar);
+		print 'error procedure : ' + error_procedure();
 		print '=========================================='
 
 	end catch
