@@ -55,4 +55,5 @@ In this project, you:
 This project is inspired by and followed by the SQL course by [data with baraa](https://www.youtube.com/@datawithbaraa).
 
 Special thanks to baraa for providing excellent educational content and guidance on Medallion Architecture (bronze, silver, and gold layers).
+
 This repository is maintained for educational purposes, with my own learning, implementation, and understanding of the concepts.
