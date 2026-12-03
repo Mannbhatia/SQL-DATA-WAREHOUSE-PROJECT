@@ -254,4 +254,4 @@ end catch
 end
 go
 
-exec silver.load_silver
+exec silver.load_silver;
