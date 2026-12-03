@@ -252,3 +252,6 @@ begin catch
 	print '========================================='
 end catch
 end
+go
+
+exec silver.load_silver
