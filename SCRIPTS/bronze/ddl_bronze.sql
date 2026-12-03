@@ -16,7 +16,7 @@ cst_id int,
 cst_key varchar(50),
 cst_firstname varchar(50),
 cst_lastname varchar(50),
-cst_matirial_status varchar(50),
+cst_marital_status varchar(50),
 cst_gender varchar(50),
 cst_create_date date
 );
