@@ -57,3 +57,13 @@ This project is inspired by and followed by the SQL course by [data with baraa](
 Special thanks to baraa for providing excellent educational content and guidance on Medallion Architecture (bronze, silver, and gold layers).
 
 This repository is maintained for educational purposes, with my own learning, implementation, and understanding of the concepts.
+
+## About Me
+
+Hi, I'm Mann! I'm a Computer Science graduate passionate about Data Analytics and SQL.
+
+I'm currently building my skills in SQL, Excel, and Power BI, with a strong interest in data cleaning, data transformation, and data visualization.
+
+I enjoy learning new technologies, solving problems, and working on practical projects to improve my analytical skills.
+
+I'm continuously learning and working towards becoming a skilled Data Analyst.
