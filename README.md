@@ -50,7 +50,7 @@ In this project, you:
 
 ---
 
-## Acknowledgements 
+## 🤝 Acknowledgements 
 
 This project is inspired by and followed by the SQL course by [data with baraa](https://www.youtube.com/@datawithbaraa).
 
@@ -58,7 +58,7 @@ Special thanks to baraa for providing excellent educational content and guidance
 
 This repository is maintained for educational purposes, with my own learning, implementation, and understanding of the concepts.
 
-## About Me
+## 👋 About Me
 
 Hi, I'm Mann! I'm a Computer Science graduate passionate about Data Analytics and SQL.
 
