@@ -57,15 +57,15 @@ create view gold.dim_products as
 select
 row_number() over(order by pn.prd_start_dt,pn.prd_key)  as product_key, -- surogate key
 pn.prd_id		     as product_id,
-pn.prd_key		   as product_number,
+pn.prd_key		     as product_number,
 pn.prd_nm		     as product_name,
 pn.cat_id		     as category_id,
 pc.cat			     as category,
 pc.subcat		     as subcategory,
 pc.maintenance,
-pn.prd_cost		   as cost,
-pn.prd_line		   as product_line,
-pn.prd_start_dt	 as start_date
+pn.prd_cost		     as cost,
+pn.prd_line		     as product_line,
+pn.prd_start_dt	     as start_date
 from silver.crm_prd_info pn
 left join silver.erp_px_cat_g1v2 pc 
 on pn.cat_id = pc.id
@@ -83,15 +83,15 @@ go
 
 create view gold.fact_sales as 
 select 
-sls_ord_num		 as order_number,
+sls_ord_num		  as order_number,
 pr.product_key,
 cu.customer_key,
-sls_order_dt	 as order_date,
-sls_ship_dt		 as shipping_date,
-sls_due_dt	   as due_date,
-sls_sales      as sales_amount,
-sls_quantity	 as quantity,
-sls_price		   as price
+sls_order_dt	  as order_date,
+sls_ship_dt		  as shipping_date,
+sls_due_dt	      as due_date,
+sls_sales         as sales_amount,
+sls_quantity	  as quantity,
+sls_price		  as price
 from silver.crm_sales_details sd
 left join gold.dim_products pr
 on sd.sls_prd_key = pr.product_number
